@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-cream: #f5f3ee;
+  --color-cream-dim: #ece8df;
+  --color-ink: #17181c;
+  --color-ink-soft: #55575f;
+  --color-gold: #d9a441;
+  --color-gold-dim: #eecd8f;
+  --color-line: #d8d4c8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.blob {
+  border-radius: 62% 38% 35% 65% / 58% 42% 58% 42%;
+}
+
+.blob-alt {
+  border-radius: 42% 58% 65% 35% / 45% 55% 45% 55%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (pointer: coarse) {
+  [data-cursor-dot],
+  [data-cursor-ring] {
+    display: none;
+  }
+}
+
+@media (pointer: fine) {
+  body,
+  a,
+  button {
+    cursor: none;
+  }
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;             /* Chrome, Safari, Opera */
+}
