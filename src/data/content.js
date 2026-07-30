@@ -22,7 +22,7 @@ export const about = {
     { value: '2', label: 'Major products developed' },
   ],
 }
-
+const base = import.meta.env.BASE_URL;
 export const projects = [
   {
     id: '01',
@@ -33,8 +33,8 @@ export const projects = [
       'Designed and developed a portable water quality monitoring system using ESP32, BLE communication, and multiple sensors. Built a cloud-connected backend with Supabase, PostgreSQL, real-time subscriptions, user authentication, and Stripe-powered subscription management.',
     stack: ['ESP32', 'BLE', 'Supabase', 'PostgreSQL', 'Stripe'],
     screenshots: [
-      '/projects/aquaprotect-1.png',
-      '/projects/aquaprotect-2.jpg',
+      '${base}projects/aquaprotect-1.png',
+      '${base}projects/aquaprotect-2.jpg',
     ],
     link: '', // optionnel — laisse vide si pas de lien
   },
@@ -47,8 +47,8 @@ export const projects = [
       'A cross-platform team collaboration application featuring real-time chat, meeting scheduling, user profiles, and Google Calendar integration. Built with Flutter Clean Architecture, BLoC state management, and Firebase services.',
     stack: ['Flutter', 'BLoC', 'Firebase', 'Google Calendar API'],
     screenshots: [
-      '/projects/hourlink-1.png',
-      '/projects/hourlink-2.png',
+      '${base}projects/hourlink-1.png',
+      '${base}projects/hourlink-2.png',
     ],
     link: 'https://github.com/Amina151004/HourLink',
   },
@@ -61,9 +61,9 @@ export const projects = [
       'A comprehensive university planning and management platform designed to help students organize their academic life. Developed a modern React frontend and a Laravel backend with RESTful APIs, featuring academic scheduling, task management, deadline tracking, and calendar integration for efficient study planning.',
     stack: ['React', 'Laravel', 'REST API'],
     screenshots: [
-      '/projects/uniplanr-1.png',
-      '/projects/uniplanr-2.png',
-      '/projects/uniplanr-3.png',
+      '${base}projects/uniplanr-1.png',
+      '${base}projects/uniplanr-2.png',
+      '${base}projects/uniplanr-3.png',
     ],
     link: 'https://github.com/Amina151004/UniPlanr',
   },
