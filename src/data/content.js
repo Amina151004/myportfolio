@@ -66,6 +66,21 @@ export const projects = [
     ],
     link: 'https://github.com/Amina151004/UniPlanr',
   },
+  {
+  id: '04',
+  title: 'No-Code Website Development',
+  category: 'Web Design & No-Code Development',
+  year: '2025',
+  description:
+    'Designed and developed modern, responsive websites using Wix, Webflow, and Framer. Created landing pages, business websites, portfolio sites, and marketing-focused experiences with custom layouts, animations, CMS integration, SEO optimization, and mobile-first design principles. Focused on delivering fast, visually appealing, and user-friendly web solutions without traditional coding requirements.',
+  stack: ['Wix', 'Webflow', 'Framer', 'CMS', 'SEO'],
+  screenshots: [
+    `${base}projects/nocode-1.png`,
+    `${base}projects/nocode-2.png`,
+    `${base}projects/nocode-3.png`,
+  ],
+  link: '',
+}
 ]
 
 export const education = [
