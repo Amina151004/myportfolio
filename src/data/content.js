@@ -66,8 +66,20 @@ export const projects = [
     ],
     link: 'https://github.com/Amina151004/UniPlanr',
   },
+  { 
+    id: '04', 
+    title: 'Transformat', 
+    category: 'SaaS & Mobile Application', 
+    year: '2026', 
+    description: 'A ready-to-launch file conversion SaaS with a functional Android application, secure user authentication, Free and Pro subscription plans, backend rate limiting, and a dedicated product landing page. Designed to provide a simple and privacy-focused file conversion experience.', 
+    stack: ['Flutter', 'Node.js', 'Supabase', 'Stripe'], 
+    screenshots: [ 
+      `${base}projects/transformat-1.png`, 
+      `${base}projects/transformat-2.png`, 
+      `${base}projects/transformat-3.png`], 
+    link: 'https://transformat-17.netlify.app/', },
   {
-  id: '04',
+  id: '05',
   title: 'No-Code Website Development',
   category: 'Web Design & No-Code Development',
   year: '2025',

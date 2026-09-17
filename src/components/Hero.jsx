@@ -111,7 +111,7 @@ export default function Hero() {
         />
       </div>
       <div className="grid md:grid-cols-[1.1fr_0.9fr] gap-16 items-center">
-        {/* left column */}
+        {/* left column */} 
         <div>
           <div data-hero-eyebrow className="flex items-center gap-3 mb-6">
             <span className="h-px w-10 bg-gold" />
